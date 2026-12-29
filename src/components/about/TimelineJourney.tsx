@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import {
   GraduationCapIcon,
   BriefcaseIcon,
@@ -10,6 +10,7 @@ import {
 } from '@/components/icons';
 import { milestones } from '@/data';
 import { MilestoneItem } from '@/types';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 type CategoryFilter = 'all' | 'academic' | 'consulting' | 'award' | 'certification';
 
@@ -55,11 +56,71 @@ const GIT_COMMITS = [
 export const TimelineJourney: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState<CategoryFilter>('all');
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [activeIndex, setActiveIndex] = useState<number>(0);
+  const prefersReducedMotion = useReducedMotion();
+
+  const railRef = useRef<HTMLDivElement>(null);
+  const progressBarRef = useRef<HTMLDivElement>(null);
+  const progressHeadRef = useRef<HTMLDivElement>(null);
+  const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   const filteredMilestones = milestones.filter((item) => {
     if (activeFilter === 'all') return true;
     return item.category === activeFilter;
   });
+
+  const updateScrollProgress = useCallback(() => {
+    const rail = railRef.current;
+    if (!rail) return;
+
+    const rect = rail.getBoundingClientRect();
+    const readingLine = window.innerHeight * 0.55;
+    const rawProgress = rect.height > 0 ? (readingLine - rect.top) / rect.height : 0;
+    const progress = prefersReducedMotion ? 1 : Math.min(1, Math.max(0, rawProgress));
+
+    if (progressBarRef.current) {
+      progressBarRef.current.style.transform = `scaleY(${progress})`;
+    }
+    if (progressHeadRef.current) {
+      progressHeadRef.current.style.top = `${progress * 100}%`;
+      progressHeadRef.current.style.opacity = progress > 0 && progress < 1 ? '1' : '0';
+    }
+
+    // Highlight milestones passed by the scroll reading line
+    let latestActive = 0;
+    for (let idx = 0; idx < filteredMilestones.length; idx++) {
+      const el = itemRefs.current[idx];
+      if (!el) continue;
+      const itemRect = el.getBoundingClientRect();
+      if (itemRect.top + 24 <= readingLine) {
+        latestActive = idx;
+      }
+    }
+    setActiveIndex((prev) => (prev === latestActive ? prev : latestActive));
+  }, [prefersReducedMotion, filteredMilestones.length]);
+
+  useEffect(() => {
+    let rafId: number | null = null;
+    const onScroll = () => {
+      if (rafId !== null) return;
+      rafId = requestAnimationFrame(() => {
+        updateScrollProgress();
+        rafId = null;
+      });
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    updateScrollProgress();
+
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+      }
+    };
+  }, [updateScrollProgress, activeFilter, expandedId]);
 
   const toggleExpand = (id: string) => {
     setExpandedId((prev) => (prev === id ? null : id));
@@ -120,35 +181,66 @@ export const TimelineJourney: React.FC = () => {
         </div>
       </div>
 
-      {/* Vertical Timeline Stream */}
-      <div className="relative pl-6 sm:pl-7 border-l-2 border-white/10 space-y-5 before:absolute before:top-0 before:-left-[5px] before:w-2 before:h-2 before:rounded-full before:bg-[#c6ff00]">
+      {/* Vertical Timeline Stream with Scroll-Linked Progress Rail */}
+      <div ref={railRef} className="relative pl-6 sm:pl-7 space-y-5">
+        {/* Static Background Rail */}
+        <div
+          aria-hidden="true"
+          className="absolute top-0 bottom-0 left-0 w-[2px] bg-white/10 rounded-full"
+        />
+
+        {/* Scroll-Driven Neon Progress Fill */}
+        <div
+          ref={progressBarRef}
+          aria-hidden="true"
+          className="absolute top-0 bottom-0 left-0 w-[2px] bg-gradient-to-b from-[#c6ff00]/60 via-[#c6ff00] to-[#c6ff00] origin-top rounded-full shadow-[0_0_10px_rgba(198,255,0,0.65)] will-change-transform"
+          style={{ transform: 'scaleY(0)' }}
+        />
+
+        {/* Moving Glowing Head Dot */}
+        <div
+          ref={progressHeadRef}
+          aria-hidden="true"
+          className="absolute left-[1px] -translate-x-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-[#c6ff00] shadow-[0_0_12px_#c6ff00,0_0_20px_rgba(198,255,0,0.8)] pointer-events-none transition-opacity duration-150 z-10"
+          style={{ top: '0%', opacity: 0 }}
+        />
+
         {filteredMilestones.map((item, index) => {
           const meta = categoryMeta[item.category];
           const isExpanded = expandedId === item.id || (!expandedId && index === 0);
+          const isPassed = index <= activeIndex;
+          const isCurrent = index === activeIndex;
           const commitHash = GIT_COMMITS[index % GIT_COMMITS.length];
 
           return (
             <div
               key={item.id}
+              ref={(el) => {
+                itemRefs.current[index] = el;
+              }}
               className="relative group transition-all duration-200"
             >
               {/* Timeline Connector Dot */}
               <div
-                className={`absolute -left-[31px] sm:-left-[35px] top-4 w-3.5 h-3.5 rounded-full border-2 bg-[#0c0e0d] transition-all duration-200 flex items-center justify-center ${
-                  index === 0
-                    ? 'border-[#c6ff00] ring-4 ring-[#c6ff00]/20'
+                className={`absolute -left-[30px] sm:-left-[34px] top-4 w-3.5 h-3.5 rounded-full border-2 bg-[#0c0e0d] transition-all duration-300 flex items-center justify-center z-10 ${
+                  isCurrent
+                    ? 'border-[#c6ff00] ring-4 ring-[#c6ff00]/25 scale-110'
+                    : isPassed
+                    ? 'border-[#c6ff00] shadow-[0_0_10px_rgba(198,255,0,0.45)]'
                     : 'border-white/30 group-hover:border-[#c6ff00]'
                 }`}
               >
-                {index === 0 && (
+                {isCurrent ? (
                   <span className="w-1.5 h-1.5 rounded-full bg-[#c6ff00] animate-pulse" />
-                )}
+                ) : isPassed ? (
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#c6ff00]/70" />
+                ) : null}
               </div>
 
               {/* Milestone Card */}
               <div
                 className={`p-4 sm:p-5 rounded-2xl border transition-all duration-200 ${
-                  isExpanded
+                  isCurrent || isExpanded
                     ? 'bg-white/[0.04] border-[#c6ff00]/40 shadow-lg shadow-black/40'
                     : 'bg-white/[0.02] hover:bg-white/[0.03] border-white/[0.07] hover:border-white/15'
                 }`}
