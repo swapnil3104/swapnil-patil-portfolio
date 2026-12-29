@@ -331,7 +331,7 @@ export const projectsUIUX: ProjectUIUX[] = [
     category: 'Mobile App',
     badge: 'Mobile Commerce App',
     screenCount: '22+ Mobile Screens',
-    image: '/assets/uiux/food-app-ui.webp',
+    image: '/assets/uiux/food-app.webp',
     description: 'An appetizing mobile food ordering journey featuring vivid food photography, intuitive modifier customizers, one-tap checkout, and live GPS driver tracking.',
     designSystemTokens: [
       { label: 'Grid Architecture', value: '4-Column Mobile Grid (390px / 393px iOS)' },
