@@ -389,7 +389,7 @@ export const WorkPage: React.FC = () => {
                   github.com/swapnil3104
                 </span>
                 <span className="font-mono text-xs text-[#c6ff00]">
-                  15+ Public Repositories · Active Commits
+                  {projectsGitHub.length}+ Featured Repositories · Active Commits
                 </span>
                 <div className="absolute top-3.5 left-3.5 z-10">
                   <span className="inline-flex items-center px-2.5 py-1 rounded-md text-[11px] font-mono font-semibold bg-[#c6ff00] text-black shadow-md">
@@ -414,7 +414,7 @@ export const WorkPage: React.FC = () => {
               <div className="pt-4 border-t border-white/[0.06] flex items-center justify-between font-mono text-xs text-[#c6ff00]">
                 <span className="font-semibold flex items-center gap-2">
                   <span>Visit @swapnil3104 on GitHub</span>
-                  <span className="text-[#8a928f]">· 15+ Repos</span>
+                  <span className="text-[#8a928f]">· {projectsGitHub.length}+ Repos</span>
                 </span>
                 <ArrowUpRightIcon className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </div>

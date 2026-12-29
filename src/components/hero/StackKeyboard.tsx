@@ -157,7 +157,7 @@ const STACK_DATA: KeycapData[] = [
     experience: '4+ Years',
     frequency: 'Daily Production',
     role: 'Version Control, Atomic Commits & Branch Workflows',
-    deployedIn: ['12+ GitHub Repos', 'Commercial Client Deliveries'],
+    deployedIn: ['10+ Featured GitHub Repos', 'Commercial Client Deliveries'],
     philosophy: 'Conventional commits, feature branching, rebase workflows, and clean commit history.',
   },
   {

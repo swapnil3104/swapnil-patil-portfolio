@@ -137,7 +137,7 @@ export const WorkSection: React.FC = () => {
             <GitHubIcon size={16} className="text-white group-hover:text-[#c6ff00] transition-colors" />
             <span className="font-semibold">View All on GitHub</span>
             <span className="px-2 py-0.5 rounded-full bg-[#c6ff00]/15 border border-[#c6ff00]/30 text-[#c6ff00] text-[11px] font-bold">
-              15+ Repos
+              {projectsGitHub.length}+ Repos
             </span>
             <ExternalLinkIcon size={12} className="text-[#c6ff00] group-hover:translate-x-0.5 transition-transform" />
           </a>
