@@ -251,68 +251,6 @@ export const labProjects: LabProject[] = [
     cloneCommand: 'git clone https://github.com/swapnil3104/Model-Context-Protocol-Learning-Path.git',
   },
   {
-    id: 'rag-engineering-lab',
-    title: 'RAG Engineering & Retrieval Benchmarks',
-    repo: 'swapnil3104/RAG-Engineering',
-    repoUrl: 'https://github.com/swapnil3104/RAG-Engineering',
-    category: 'Generative AI',
-    language: 'Python',
-    badge: 'Retrieval Systems',
-    description: 'Systematic evaluations of document chunking strategies, embedding dimensionality, vector databases, and cross-encoder re-ranking for RAG.',
-    modules: [
-      'Fixed-size vs. recursive character chunking comparisons',
-      'Dense vector vs. hybrid BM25 lexical search ranking',
-      'Cross-encoder re-ranking precision/recall trade-offs',
-      'Automated synthetic Q&A evaluation pipelines'
-    ],
-    topics: ['RAG', 'Vector Search', 'LangChain', 'ChromaDB', 'FAISS', 'BM25', 'Cross-Encoders'],
-    stats: {
-      commits: 'Benchmarked',
-      status: 'Research Lab',
-      language: 'Python / LangChain',
-    },
-    prerequisites: ['Python 3.10+', 'Embeddings Concept', 'Cosine Similarity', 'Vector Stores'],
-    curriculumPhases: [
-      {
-        phase: 'Phase 01',
-        title: 'Document Ingestion & Chunking Strategies',
-        topics: [
-          'Fixed-token vs. recursive character chunking evaluations',
-          'Contextual chunk headers & document structure awareness',
-          'Metadata enrichment for multi-tenant filtering'
-        ]
-      },
-      {
-        phase: 'Phase 02',
-        title: 'Embedding Models & Vector Indices',
-        topics: [
-          'Evaluating dense embedding models (text-embedding-3-small, BGE, E5)',
-          'HNSW vs. Flat index memory and latency benchmarks in Chroma & FAISS',
-          'Cosine similarity vs. dot product vs. Euclidean distance metrics'
-        ]
-      },
-      {
-        phase: 'Phase 03',
-        title: 'Hybrid Search & Re-ranking',
-        topics: [
-          'Combining dense semantic vectors with BM25 sparse keyword search',
-          'Reciprocal Rank Fusion (RRF) weighting strategies',
-          'Cross-encoder re-ranking with Cohere / BGE-Reranker'
-        ]
-      },
-      {
-        phase: 'Phase 04',
-        title: 'RAG Evaluation & Synthesis',
-        topics: [
-          'Ragas / TruLens metrics: Context Relevance, Groundedness, Answer Relevance',
-          'Synthetic test set generation using LLM self-instruct',
-          'Hallucination guardrails & prompt grounding templates'
-        ]
-      }
-    ],
-    cloneCommand: 'git clone https://github.com/swapnil3104/RAG-Engineering.git',
-  },
-  {
     id: 'threejs-arcade-runner',
     title: '3D Arcade Runner WebGL Experiment',
     repo: 'swapnil3104/3D_Car_RunningGame',
