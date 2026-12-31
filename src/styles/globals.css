@@ -19,6 +19,7 @@
     scroll-behavior: smooth;
     color-scheme: dark;
     background-color: #0c0e0d;
+    overflow-x: clip;
   }
 
   body {
@@ -28,7 +29,8 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     min-height: 100vh;
-    overflow-x: hidden;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: rgba(198, 255, 0, 0.15);
   }
 
   /* Architectural Grid Texture Overlay */
@@ -367,13 +369,14 @@
   .fx-decoder-swapnil {
     font-family: var(--font-mono, "JetBrains Mono", monospace);
     font-weight: 800;
-    font-size: clamp(2.2rem, 7.8vw, 6.75rem);
+    font-size: clamp(1.25rem, 6.4vw, 6.75rem);
     line-height: 1.1;
-    letter-spacing: .08em;
+    letter-spacing: clamp(0.02em, 0.6vw, 0.08em);
     color: var(--ink-3);
     display: inline-block;
     text-align: center;
     white-space: nowrap;
+    max-width: 100%;
     text-transform: uppercase;
     user-select: none;
     transition: text-shadow 0.3s ease;
@@ -381,6 +384,15 @@
   .fx-decoder-swapnil::after {
     content: "▓K#R1&Q ▒4%X@!";
     animation: fx-decoder-swapnil 4s steps(1) infinite;
+  }
+
+  /* Hide scrollbar while keeping scrollability */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
 }
 
@@ -451,6 +463,14 @@
   body.has-custom-cursor .clickable,
   body.has-custom-cursor .cursor-pointer {
     cursor: none !important;
+  }
+}
+
+/* Touch Device Optimizations: prevent sticky hover transforms & lighten heavy blur */
+@media (hover: none) and (pointer: coarse) {
+  .sh-editorial-card.is-revealed:hover {
+    transform: none;
+    box-shadow: none;
   }
 }
 
