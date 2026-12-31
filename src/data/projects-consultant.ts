@@ -16,7 +16,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Delivered sub-second page loads, interactive case study transitions, and a 40% increase in inbound client inquiries.',
     techStack: ['React', 'Next.js', 'TailwindCSS', 'Framer Motion'],
     verified: true,
-    image: '/assets/consultant/studio-squanta.webp',
+    image: '/assets/consultant/studio-squanta.webp?v=2',
     featured: true,
     deliverables: [
       'Interactive agency portfolio & case study showcase',
@@ -70,7 +70,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Established institutional credibility for enterprise B2B sales cycles with custom service architecture diagrams.',
     techStack: ['TypeScript', 'React', 'TailwindCSS', 'Vercel'],
     verified: true,
-    image: '/assets/consultant/altecht.webp',
+    image: '/assets/consultant/altecht.webp?v=2',
     featured: true,
     deliverables: [
       'Enterprise cloud IT capability showcase',
@@ -124,7 +124,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Streamlined client proposal workflows and showcased 50+ video production assets without performance degradation.',
     techStack: ['HTML5', 'Modern CSS', 'JavaScript', 'Responsive Grid'],
     verified: true,
-    image: '/assets/consultant/ss-creation.webp',
+    image: '/assets/consultant/ss-creation.webp?v=2',
     featured: false,
     deliverables: [
       'Interactive visual storyline & creative timeline',
@@ -178,7 +178,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Unified multi-entity operations with structured corporate profiles and direct department inquiry routing.',
     techStack: ['React', 'TailwindCSS', 'Cloudflare', 'SEO Suite'],
     verified: true,
-    image: '/assets/consultant/samarth-business-group.webp',
+    image: '/assets/consultant/samarth-business-group.webp?v=2',
     featured: false,
     deliverables: [
       'Multi-subsidiary corporate architecture',
@@ -236,7 +236,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Enabled automated quote requests directly from product specification pages, accelerating sales turnaround by 3x.',
     techStack: ['WordPress', 'WooCommerce', 'Custom PHP', 'TailwindCSS'],
     verified: true,
-    image: '/assets/consultant/display-promotion.webp',
+    image: '/assets/consultant/display-promotion.webp?v=2',
     featured: false,
     deliverables: [
       'B2B product specification catalog',
@@ -290,7 +290,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Delivered mobile-first checkout flow with Razorpay integration, reducing cart abandonment by 28%.',
     techStack: ['Shopify', 'Liquid', 'TailwindCSS', 'Razorpay API'],
     verified: true,
-    image: '/assets/consultant/muscle-build-nutrition.webp',
+    image: '/assets/consultant/muscle-build-nutrition.webp?v=2',
     featured: true,
     deliverables: [
       'Mobile-first e-commerce storefront',
@@ -344,7 +344,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Increased high-ticket wedding inquiry conversions with interactive venue gallery filters and budget estimator.',
     techStack: ['React', 'Vite', 'TailwindCSS', 'EmailJS'],
     verified: true,
-    image: '/assets/consultant/shubharambh-events.webp',
+    image: '/assets/consultant/shubharambh-events.webp?v=2',
     featured: false,
     deliverables: [
       'Luxury wedding visual portfolio & video reels',
@@ -398,7 +398,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Expanded retail reach from local physical boutique to pan-India online clientele with seamless order management.',
     techStack: ['Shopify', 'Custom Theme', 'TailwindCSS', 'CDN Assets'],
     verified: true,
-    image: '/assets/consultant/prerna-saree.webp',
+    image: '/assets/consultant/prerna-saree.webp?v=2',
     featured: false,
     deliverables: [
       'High-resolution textile zoom lookbook',
@@ -456,7 +456,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Positioned studio for global venture partnerships and accelerated technical recruitment pipeline.',
     techStack: ['Next.js', 'TypeScript', 'TailwindCSS', 'Framer Motion'],
     verified: true,
-    image: '/assets/consultant/bytepro-labs.webp',
+    image: '/assets/consultant/bytepro-labs.webp?v=2',
     featured: true,
     deliverables: [
       'Startup incubator venture narrative',
@@ -510,7 +510,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Demonstrates modern SPA architecture with zero cold-start delay and verified Vercel edge deployment.',
     techStack: ['React', 'TypeScript', 'TailwindCSS', 'Vercel Edge'],
     verified: true,
-    image: '/assets/consultant/spark.webp',
+    image: '/assets/consultant/spark.webp?v=2',
     featured: false,
     deliverables: [
       'Glassmorphic dark micro-interaction interface',
@@ -564,7 +564,7 @@ export const projectsConsultant: ProjectConsultant[] = [
     businessImpact: 'Serves active engineering students across Maharashtra colleges with high uptime and mobile accessibility.',
     techStack: ['React', 'TailwindCSS', 'Firebase', 'Vercel'],
     verified: true,
-    image: '/assets/consultant/student-x.webp',
+    image: '/assets/consultant/student-x.webp?v=2',
     featured: false,
     deliverables: [
       'Engineering branch syllabus & notes repository',

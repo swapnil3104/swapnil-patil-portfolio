@@ -11,7 +11,7 @@ export const projectsUIUX: ProjectUIUX[] = [
     category: 'Web Platform & Dashboard',
     badge: 'Enterprise SaaS System',
     screenCount: '14+ Screens & Views',
-    image: '/assets/uiux/houstrack.webp',
+    image: '/assets/uiux/houstrack.webp?v=2',
     description: 'A comprehensive operational dashboard for landlords and property managers to track unit occupancy, automate rent collection, and manage maintenance tickets with high visual clarity.',
     designSystemTokens: [
       { label: 'Grid Architecture', value: '12-Column Responsive (8pt Spacing)' },
@@ -91,7 +91,7 @@ export const projectsUIUX: ProjectUIUX[] = [
     category: 'Mobile App',
     badge: 'Mobile Booking Experience',
     screenCount: '18+ Mobile Screens',
-    image: '/assets/uiux/glowvita.webp',
+    image: '/assets/uiux/glowvita.webp?v=2',
     description: 'An elegant mobile salon appointment interface allowing clients to browse curated beauty treatments, inspect stylist portfolios, and book calendar slots seamlessly.',
     designSystemTokens: [
       { label: 'Grid Architecture', value: '4-Column Mobile Grid (390px / 393px iOS)' },
@@ -171,7 +171,7 @@ export const projectsUIUX: ProjectUIUX[] = [
     category: 'Web Platform & Dashboard',
     badge: 'Desktop Web App',
     screenCount: '16+ Screens & Variants',
-    image: '/assets/uiux/melodies.webp',
+    image: '/assets/uiux/melodies.webp?v=2',
     description: 'A dark-mode music streaming web client combining lossless audio controls with real-time shared listening rooms, synchronized chat, and collaborative playlist curation.',
     designSystemTokens: [
       { label: 'Grid Architecture', value: '3-Pane Desktop Layout (Left Nav, Main Canvas, Right Social)' },
@@ -251,7 +251,7 @@ export const projectsUIUX: ProjectUIUX[] = [
     category: 'Mobile App',
     badge: 'Mobile Travel App',
     screenCount: '20+ Flow Screens',
-    image: '/assets/uiux/flymitra.webp',
+    image: '/assets/uiux/flymitra.webp?v=2',
     description: 'A rapid flight comparison and booking app simplifying multi-city itineraries, baggage allowance rules, and real-time gate departure tracking.',
     designSystemTokens: [
       { label: 'Grid Architecture', value: '4-Column Mobile Grid (390px Layout)' },
@@ -331,7 +331,7 @@ export const projectsUIUX: ProjectUIUX[] = [
     category: 'Mobile App',
     badge: 'Mobile Commerce App',
     screenCount: '22+ Mobile Screens',
-    image: '/assets/uiux/food-app.webp',
+    image: '/assets/uiux/food-app.webp?v=2',
     description: 'An appetizing mobile food ordering journey featuring vivid food photography, intuitive modifier customizers, one-tap checkout, and live GPS driver tracking.',
     designSystemTokens: [
       { label: 'Grid Architecture', value: '4-Column Mobile Grid (390px / 393px iOS)' },

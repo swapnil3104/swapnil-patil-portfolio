@@ -14,7 +14,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['Python', 'PyTorch', 'PennyLane', 'Qiskit', 'OpenCV', 'XAI'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/quantum-deepfake-detection.webp',
+    image: '/assets/projects/quantum-deepfake-detection.webp?v=2',
     highlights: [
       'Hybrid quantum-classical deep learning architecture',
       'Explainable AI (XAI) heatmaps interpreting facial manipulation cues',
@@ -61,7 +61,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['Python', 'LangChain', 'FastAPI', 'React', 'VectorDB', 'OpenAI'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/mentora-ai.webp',
+    image: '/assets/projects/mentora-ai.webp?v=2',
     highlights: [
       'Interactive AI study companion breaking down complex technical concepts',
       'Contextual Q&A tutor for clearing subject doubts in real time',
@@ -108,7 +108,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['PHP', 'Python', 'OpenCV', 'Face API', 'JavaScript', 'MySQL'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/face-attendance.webp',
+    image: '/assets/projects/face-attendance.webp?v=2',
     highlights: [
       'Real-time facial detection and matching from camera feed',
       'Role-based authentication separating administrator and lecturer portals',
@@ -155,7 +155,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Python', 'Flask', 'Security Heuristics'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/url-safety-checker.webp',
+    image: '/assets/projects/url-safety-checker.webp?v=2',
     highlights: [
       'Real-time URL threat auditing and security analysis',
       'Inspection of domain structure, protocol security (SSL/HTTPS), and redirection hops',
@@ -203,7 +203,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['React', 'Three.js', 'TailwindCSS', 'Zustand', 'WebGL', 'Web Audio API'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/3d-car-running-game.webp',
+    image: '/assets/projects/3d-car-running-game.webp?v=2',
     highlights: [
       'Procedural infinite 3D road generation and obstacle spawning',
       'Responsive keyboard and touch steering with smooth collision physics',
@@ -250,7 +250,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['Python', 'YOLOv8', 'OpenCV', 'Computer Vision', 'FastAPI'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/roadguard-ai.webp',
+    image: '/assets/projects/roadguard-ai.webp?v=2',
     highlights: [
       'Real-time video-based road surface defect and pothole localization',
       'Fine-tuned YOLOv8 computer vision detection model',
@@ -297,7 +297,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['Python', 'OpenCV', 'Dlib', 'Raspberry Pi', 'Computer Vision'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/drishtidrive-ai.webp',
+    image: '/assets/projects/drishtidrive-ai.webp?v=2',
     highlights: [
       'Facial landmark tracking analyzing eye aspect ratio and yawning patterns',
       'Real-time visual monitoring designed for nighttime vehicle cabin conditions',
@@ -344,7 +344,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['TypeScript', 'React', 'TailwindCSS', 'HTML5', 'CSS3'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/self-care-ai.webp',
+    image: '/assets/projects/self-care-ai.webp?v=2',
     highlights: [
       'Interactive daily wellness routines and self-care habit logging',
       'Clean modern dashboard built with TypeScript and responsive styling',
@@ -390,7 +390,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['JavaScript', 'PHP', 'MySQL', 'HTML5', 'CSS3', 'Bootstrap'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/student-attendance.webp',
+    image: '/assets/projects/student-attendance.webp?v=2',
     highlights: [
       'Teacher and student dedicated authentication dashboards',
       'Daily classroom attendance marking and historical record lookup',
@@ -436,7 +436,7 @@ export const projectsGitHub: ProjectGitHub[] = [
     tags: ['Python', 'TypeScript', 'MCP SDK', 'JSON-RPC', 'Node.js'],
     branch: 'main',
     visibility: 'Public',
-    image: '/assets/projects/mcp-learning-path.webp',
+    image: '/assets/projects/mcp-learning-path.webp?v=2',
     highlights: [
       'Step-by-step learning modules for Model Context Protocol primitives',
       'Reference server examples demonstrating tools, resources, and prompts',

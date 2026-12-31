@@ -98,7 +98,7 @@ export const WorkPage: React.FC = () => {
         specLabel,
         specValue,
         tags: p.tags.slice(0, 4),
-        image: p.image || '/assets/projects/quantum-deepfake-detection.webp',
+        image: p.image || '/assets/projects/quantum-deepfake-detection.webp?v=2',
         original: p,
       });
     });
@@ -120,7 +120,7 @@ export const WorkPage: React.FC = () => {
         specLabel,
         specValue,
         tags: c.techStack.slice(0, 4),
-        image: c.image || '/assets/consultant/studio-squanta.webp',
+        image: c.image || '/assets/consultant/studio-squanta.webp?v=2',
         original: c,
       });
     });
@@ -138,7 +138,7 @@ export const WorkPage: React.FC = () => {
         specLabel: 'Design Deliverables',
         specValue: u.screenCount ? `${u.screenCount} Screens & Token System` : 'Figma Design System & Components',
         tags: u.features ? u.features.slice(0, 4) : [u.platform, u.domain, 'Figma', 'Design System'],
-        image: u.image || '/assets/uiux/flymitra.webp',
+        image: u.image || '/assets/uiux/flymitra.webp?v=2',
         original: u,
       });
     });
@@ -305,7 +305,7 @@ export const WorkPage: React.FC = () => {
                       className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                       onError={(e) => {
                         // Fallback image if local webp fails
-                        (e.target as HTMLImageElement).src = '/assets/projects/quantum-deepfake-detection.webp';
+                        (e.target as HTMLImageElement).src = '/assets/projects/quantum-deepfake-detection.webp?v=2';
                       }}
                     />
 
