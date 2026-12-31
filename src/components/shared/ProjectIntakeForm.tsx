@@ -110,7 +110,7 @@ export const ProjectIntakeForm: React.FC = () => {
                 placeholder="e.g. Acme Health or Dr. Sarah"
                 value={clientName}
                 onChange={(e) => setClientName(e.target.value)}
-                className="w-full bg-white/[0.03] border border-white/[0.12] focus:border-[#c6ff00] focus:ring-1 focus:ring-[#c6ff00] rounded-xl px-4 py-3 text-sm text-typography-headline placeholder-white/20 transition-all font-mono outline-none"
+                className="w-full bg-white/[0.03] border border-white/[0.12] focus:border-[#c6ff00] focus:ring-1 focus:ring-[#c6ff00] rounded-xl px-4 py-3 min-h-[44px] text-base sm:text-sm text-typography-headline placeholder-white/20 transition-all font-mono outline-none"
               />
             </div>
 
@@ -125,11 +125,11 @@ export const ProjectIntakeForm: React.FC = () => {
                 <ArrowRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
 
-              <div className="text-xs text-[#8a928f] font-mono flex items-center gap-1.5">
+              <div className="text-xs text-[#8a928f] font-mono flex flex-wrap items-center gap-1.5 min-w-0">
                 <span>or email directly:</span>
                 <a
                   href="mailto:swapnilpatil3104@gmail.com?subject=New%20Project%20Inquiry"
-                  className="text-white hover:text-[#c6ff00] underline transition-colors"
+                  className="text-white hover:text-[#c6ff00] underline transition-colors break-all"
                 >
                   swapnilpatil3104@gmail.com
                 </a>

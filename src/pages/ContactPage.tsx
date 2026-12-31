@@ -43,30 +43,30 @@ export const ContactPage: React.FC = () => {
           </div>
 
           {/* Stats Bar */}
-          <div className="grid grid-cols-3 border-y border-white/[0.12] py-6 sm:py-8 mb-10 sm:mb-12">
-            <div className="pr-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+          <div className="grid grid-cols-3 border-y border-white/[0.12] py-5 sm:py-8 mb-10 sm:mb-12">
+            <div className="pr-2 sm:pr-4 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Target Response
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
                 &lt;{responseTimeHours}h
               </div>
             </div>
-            <div className="px-4 sm:px-8 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="px-2 sm:px-8 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Client Satisfaction
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-white tracking-tight">
                 {clientSatisfactionPct}%
               </div>
             </div>
-            <div className="pl-4 sm:pl-8">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pl-2 sm:pl-8 min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Availability
               </div>
-              <div className="flex items-center gap-2 mt-1">
-                <StatusDot pulse />
-                <span className="font-mono text-sm sm:text-lg text-[#c6ff00] font-semibold">
+              <div className="flex items-center gap-1.5 sm:gap-2 mt-1">
+                <StatusDot pulse className="flex-shrink-0" />
+                <span className="font-mono text-xs sm:text-lg text-[#c6ff00] font-semibold leading-tight">
                   Q1/Q2 Roles
                 </span>
               </div>

@@ -93,21 +93,21 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
             type="button"
             onClick={onClose}
             aria-label="Close dialog"
-            className="p-2 rounded-full bg-white/[0.06] hover:bg-white/[0.12] text-typography-muted hover:text-white transition-colors"
+            className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full bg-white/[0.06] hover:bg-white/[0.12] text-typography-muted hover:text-white transition-colors flex-shrink-0"
           >
             <XIcon size={18} />
           </button>
         </div>
 
         {/* Action Bar / Clone Bar */}
-        <div className="px-6 py-3 bg-[#0a0c0b] border-b border-white/[0.06] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
-          <div className="flex items-center gap-2 text-typography-muted truncate max-w-md">
-            <span className="text-accent-emerald">$</span>
-            <code className="text-typography-body truncate">{cloneCommand}</code>
+        <div className="px-4 sm:px-6 py-3 bg-[#0a0c0b] border-b border-white/[0.06] flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
+          <div className="flex items-center gap-2 text-typography-muted min-w-0 flex-1 max-w-full">
+            <span className="text-accent-emerald flex-shrink-0">$</span>
+            <code className="text-typography-body truncate min-w-0">{cloneCommand}</code>
             <button
               type="button"
               onClick={handleCopyClone}
-              className="inline-flex items-center gap-1 px-2 py-1 rounded bg-white/[0.06] hover:bg-white/[0.1] text-typography-headline transition-colors"
+              className="inline-flex items-center gap-1 px-2 py-1 rounded bg-white/[0.06] hover:bg-white/[0.1] text-typography-headline transition-colors flex-shrink-0"
               title="Copy git clone command"
             >
               {copiedClone ? (
@@ -233,8 +233,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
                             className="w-full h-full object-cover object-center"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent pointer-events-none" />
-                          <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-xs font-mono">
-                            <span className="text-[#f2f4f3] font-semibold truncate mr-2">{project.title}</span>
+                          <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2 text-xs font-mono min-w-0">
+                            <span className="text-[#f2f4f3] font-semibold truncate min-w-0">{project.title}</span>
                             <button
                               type="button"
                               onClick={() => setActiveTab('architecture')}

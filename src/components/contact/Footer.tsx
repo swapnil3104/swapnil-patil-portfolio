@@ -174,10 +174,10 @@ export const Footer: React.FC = () => {
             <div className="space-y-2 text-xs font-mono">
               <a
                 href={`mailto:${CONTACT_INFO.email}`}
-                className="group flex items-center justify-between p-2.5 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] hover:border-[#c6ff00]/40 text-[#f2f4f3] transition-all"
+                className="group flex items-center justify-between gap-2 p-2.5 min-h-[44px] rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] hover:border-[#c6ff00]/40 text-[#f2f4f3] transition-all min-w-0"
               >
-                <span>{CONTACT_INFO.email}</span>
-                <span className="text-[#c6ff00] text-[11px] group-hover:translate-x-0.5 transition-transform">Email ↗</span>
+                <span className="truncate min-w-0">{CONTACT_INFO.email}</span>
+                <span className="text-[#c6ff00] text-[11px] group-hover:translate-x-0.5 transition-transform flex-shrink-0">Email ↗</span>
               </a>
 
               <a
@@ -226,7 +226,7 @@ export const Footer: React.FC = () => {
             type="button"
             onClick={handleScrollToTop}
             aria-label="Scroll back to top of the page"
-            className="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.08] hover:border-[#c6ff00]/40 text-[#f2f4f3] transition-all duration-200 hover:-translate-y-0.5"
+            className="group inline-flex items-center gap-2 px-4 py-2 min-h-[44px] rounded-full bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.08] hover:border-[#c6ff00]/40 text-[#f2f4f3] transition-all duration-200 hover:-translate-y-0.5"
           >
             <span>Back to top</span>
             <ArrowUpIcon

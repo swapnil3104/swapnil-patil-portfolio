@@ -103,28 +103,28 @@ export const LabPage: React.FC = () => {
           </div>
 
           {/* Stats Bar */}
-          <div className="grid grid-cols-3 border-y border-white/[0.12] py-6 sm:py-8 mb-10 sm:mb-12">
-            <div className="pr-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+          <div className="grid grid-cols-3 border-y border-white/[0.12] py-5 sm:py-8 mb-10 sm:mb-12">
+            <div className="pr-2 sm:pr-4 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Research Curricula
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-white tracking-tight">
                 {curriculaCount}
               </div>
             </div>
-            <div className="px-4 sm:px-8 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="px-2 sm:px-8 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Kaggle Standing
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
+              <div className="font-mono text-xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
                 Top 4%
               </div>
             </div>
-            <div className="pl-4 sm:pl-8">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pl-2 sm:pl-8 min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Open Source
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-xl sm:text-5xl font-bold text-white tracking-tight">
                 {openSourcePct}% MIT
               </div>
             </div>
@@ -271,7 +271,7 @@ export const LabPage: React.FC = () => {
                 e.preventDefault();
                 navigate('/contact');
               }}
-              className="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-[#c6ff00] hover:bg-[#d4ff00] text-black font-mono font-semibold text-sm tracking-tight transition-all duration-300 shadow-[0_0_20px_rgba(198,255,0,0.25)] hover:shadow-[0_0_30px_rgba(198,255,0,0.45)] hover:-translate-y-0.5 whitespace-nowrap flex-shrink-0"
+              className="inline-flex items-center justify-center gap-3 px-6 py-3.5 min-h-[44px] max-w-full rounded-full bg-[#c6ff00] hover:bg-[#d4ff00] text-black font-mono font-semibold text-sm tracking-tight transition-all duration-300 shadow-[0_0_20px_rgba(198,255,0,0.25)] hover:shadow-[0_0_30px_rgba(198,255,0,0.45)] hover:-translate-y-0.5 whitespace-normal sm:whitespace-nowrap text-center flex-shrink-0"
             >
               <span>Go to /contact Page</span>
               <ArrowRightIcon className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

@@ -34,9 +34,10 @@ export const TechMarquee: React.FC = () => {
     >
       <div className="flex items-center">
         {/* Monospace Label Badge on Left */}
-        <div className="flex-shrink-0 z-10 px-4 sm:px-6 bg-[#0c0e0d] flex items-center gap-2 text-xs font-mono text-typography-muted border-r border-white/[0.08] py-0.5">
+        <div className="flex-shrink-0 z-10 px-3 sm:px-6 bg-[#0c0e0d] flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-mono text-typography-muted border-r border-white/[0.08] py-0.5">
           <span className="text-[#c6ff00]">//</span>
-          <span className="font-medium whitespace-nowrap text-[#f2f4f3]">Building with &amp; Deploying for</span>
+          <span className="font-medium whitespace-nowrap text-[#f2f4f3] hidden sm:inline">Building with &amp; Deploying for</span>
+          <span className="font-medium whitespace-nowrap text-[#f2f4f3] sm:hidden">Stack</span>
         </div>
 
         {/* Marquee Track Container */}

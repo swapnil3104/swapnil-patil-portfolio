@@ -303,7 +303,7 @@ export const ContactForm: React.FC = () => {
                 aria-invalid={!!errors.name}
                 aria-describedby={errors.name ? 'name-error' : undefined}
                 placeholder="e.g. Maya Chen"
-                className={`w-full px-3.5 py-2.5 rounded-xl bg-black/40 text-typography-headline placeholder:text-typography-dim text-sm font-body border transition-all duration-150 focus:outline-none ${
+                className={`w-full px-3.5 py-2.5 min-h-[44px] rounded-xl bg-black/40 text-typography-headline placeholder:text-typography-dim text-base sm:text-sm font-body border transition-all duration-150 focus:outline-none ${
                   errors.name && touched.name
                     ? 'border-red-500/80 focus:ring-2 focus:ring-red-500/20'
                     : 'border-white/[0.1] focus:border-[#c6ff00] focus:ring-2 focus:ring-[#c6ff00]/20'
@@ -336,7 +336,7 @@ export const ContactForm: React.FC = () => {
                 aria-invalid={!!errors.email}
                 aria-describedby={errors.email ? 'email-error' : undefined}
                 placeholder="e.g. maya@acme-ventures.com"
-                className={`w-full px-3.5 py-2.5 rounded-xl bg-black/40 text-typography-headline placeholder:text-typography-dim text-sm font-body border transition-all duration-150 focus:outline-none ${
+                className={`w-full px-3.5 py-2.5 min-h-[44px] rounded-xl bg-black/40 text-typography-headline placeholder:text-typography-dim text-base sm:text-sm font-body border transition-all duration-150 focus:outline-none ${
                   errors.email && touched.email
                     ? 'border-red-500/80 focus:ring-2 focus:ring-red-500/20'
                     : 'border-white/[0.1] focus:border-[#c6ff00] focus:ring-2 focus:ring-[#c6ff00]/20'
@@ -365,7 +365,7 @@ export const ContactForm: React.FC = () => {
                 value={formData.projectType}
                 onChange={handleChange}
                 onBlur={handleBlur}
-                className="w-full px-3.5 py-2.5 rounded-xl bg-black/50 text-typography-headline text-sm font-body border border-white/[0.1] focus:border-[#c6ff00] focus:ring-2 focus:ring-[#c6ff00]/20 focus:outline-none appearance-none transition-all duration-150 cursor-pointer"
+                className="w-full px-3.5 py-2.5 min-h-[44px] rounded-xl bg-black/50 text-typography-headline text-base sm:text-sm font-body border border-white/[0.1] focus:border-[#c6ff00] focus:ring-2 focus:ring-[#c6ff00]/20 focus:outline-none appearance-none transition-all duration-150 cursor-pointer"
               >
                 {PROJECT_TYPES.map((pt) => (
                   <option
@@ -407,7 +407,7 @@ export const ContactForm: React.FC = () => {
               aria-invalid={!!errors.message}
               aria-describedby={errors.message ? 'message-error' : undefined}
               placeholder="Tell me about the role, project vision, architecture challenges, or timelines..."
-              className={`w-full px-3.5 py-2.5 rounded-xl bg-black/40 text-typography-headline placeholder:text-typography-dim text-sm font-body border transition-all duration-150 focus:outline-none resize-y min-h-[110px] ${
+              className={`w-full px-3.5 py-2.5 rounded-xl bg-black/40 text-typography-headline placeholder:text-typography-dim text-base sm:text-sm font-body border transition-all duration-150 focus:outline-none resize-y min-h-[110px] ${
                 errors.message && touched.message
                   ? 'border-red-500/80 focus:ring-2 focus:ring-red-500/20'
                   : 'border-white/[0.1] focus:border-[#c6ff00] focus:ring-2 focus:ring-[#c6ff00]/20'

@@ -59,7 +59,7 @@ export const ClientModal: React.FC<ClientModalProps> = ({ client, isOpen, onClos
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
-            className="absolute top-4 right-4 z-20 p-2 rounded-full bg-black/70 hover:bg-black/90 text-typography-muted hover:text-white border border-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-accent-emerald"
+            className="absolute top-4 right-4 z-20 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full bg-black/70 hover:bg-black/90 text-typography-muted hover:text-white border border-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-accent-emerald"
             aria-label="Close client details modal"
           >
             <XIcon size={18} />

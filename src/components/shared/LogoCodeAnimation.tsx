@@ -78,7 +78,7 @@ export const LogoCodeAnimation: React.FC<LogoCodeAnimationProps> = ({
       onClick={onClick}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className={`group relative flex items-center gap-2 font-mono text-sm sm:text-base py-1 px-2 rounded-lg bg-white/[0.02] hover:bg-white/[0.06] border border-transparent hover:border-[#c6ff00]/30 transition-all duration-300 focus-visible:outline-none select-none ${className}`}
+      className={`group relative flex items-center gap-1.5 sm:gap-2 font-mono text-xs sm:text-base py-1.5 px-1.5 sm:px-2 min-h-[44px] sm:min-h-0 rounded-lg bg-white/[0.02] hover:bg-white/[0.06] border border-transparent hover:border-[#c6ff00]/30 transition-all duration-300 focus-visible:outline-none select-none ${className}`}
       aria-label="Swapnil Patil — Return to Home"
       title="Click to navigate home (Interactive Code Logo)"
     >

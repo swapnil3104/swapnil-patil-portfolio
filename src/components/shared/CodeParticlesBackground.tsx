@@ -68,8 +68,8 @@ export const CodeParticlesBackground: React.FC = () => {
 
     setupCanvasSize();
 
-    // Initialize particles based on screen width
-    const particleCount = Math.min(20, Math.floor(width / 70));
+    // Initialize particles based on screen width (lighter budget on mobile)
+    const particleCount = width < 640 ? 6 : Math.min(20, Math.floor(width / 70));
     const particles: Particle[] = Array.from({ length: particleCount }).map(() => ({
       x: Math.random() * width,
       y: Math.random() * height,

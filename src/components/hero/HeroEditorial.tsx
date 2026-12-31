@@ -24,7 +24,7 @@ export const HeroEditorial: React.FC = () => {
       </div>
 
       {/* Primary Headline with Soren Hale Signature High-Voltage Accent */}
-      <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-bold text-[#f2f4f3] tracking-[-0.04em] leading-[0.98] mb-6 font-display">
+      <h1 className="text-[2rem] sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-bold text-[#f2f4f3] tracking-[-0.04em] leading-[1.02] sm:leading-[0.98] mb-5 sm:mb-6 font-display break-words">
         Building intelligent products{' '}
         <span className="text-[#c6ff00] drop-shadow-[0_0_24px_rgba(198,255,0,0.35)]">
           that solve real-world problems.
@@ -32,37 +32,37 @@ export const HeroEditorial: React.FC = () => {
       </h1>
 
       {/* Subheadline / Value Proposition */}
-      <p className="text-base sm:text-lg text-[#8a928f] leading-relaxed max-w-2xl mb-8 sm:mb-10 font-normal">
+      <p className="text-sm sm:text-lg text-[#8a928f] leading-relaxed max-w-2xl mb-7 sm:mb-10 font-normal">
         Computer Science Engineer engineering end-to-end machine learning pipelines,
         real-time computer vision systems, and high-performance interactive web
         products with clean code and intuitive design.
       </p>
 
       {/* Hero Metrics Bar (<dl>) */}
-      <dl className="grid grid-cols-3 gap-3 sm:gap-4 p-4 sm:p-5 rounded-2xl bg-[#121614]/85 backdrop-blur-md border border-white/[0.12] mb-8 sm:mb-10 shadow-xl">
-        <div className="flex flex-col">
-          <dt className="text-[11px] sm:text-xs text-[#8a928f] order-2 mt-1 font-mono">
+      <dl className="grid grid-cols-3 gap-2 sm:gap-4 p-3 sm:p-5 rounded-2xl bg-[#121614]/85 backdrop-blur-md border border-white/[0.12] mb-7 sm:mb-10 shadow-xl">
+        <div className="flex flex-col min-w-0">
+          <dt className="text-[10px] sm:text-xs text-[#8a928f] order-2 mt-1 font-mono leading-tight break-words">
             Commercial Deployments
           </dt>
-          <dd className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#c6ff00] tracking-tight order-1">
+          <dd className="text-xl sm:text-3xl lg:text-4xl font-bold font-display text-[#c6ff00] tracking-tight order-1">
             {deployments}+
           </dd>
         </div>
 
-        <div className="flex flex-col border-l border-white/[0.08] pl-3 sm:pl-4">
-          <dt className="text-[11px] sm:text-xs text-[#8a928f] order-2 mt-1 font-mono">
+        <div className="flex flex-col border-l border-white/[0.08] pl-2 sm:pl-4 min-w-0">
+          <dt className="text-[10px] sm:text-xs text-[#8a928f] order-2 mt-1 font-mono leading-tight break-words">
             AI/ML &amp; OSS Projects
           </dt>
-          <dd className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#c6ff00] tracking-tight order-1">
+          <dd className="text-xl sm:text-3xl lg:text-4xl font-bold font-display text-[#c6ff00] tracking-tight order-1">
             {projects}+
           </dd>
         </div>
 
-        <div className="flex flex-col border-l border-white/[0.08] pl-3 sm:pl-4">
-          <dt className="text-[11px] sm:text-xs text-[#8a928f] order-2 mt-1 font-mono">
+        <div className="flex flex-col border-l border-white/[0.08] pl-2 sm:pl-4 min-w-0">
+          <dt className="text-[10px] sm:text-xs text-[#8a928f] order-2 mt-1 font-mono leading-tight break-words">
             Figma UX Systems
           </dt>
-          <dd className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[#c6ff00] tracking-tight order-1">
+          <dd className="text-xl sm:text-3xl lg:text-4xl font-bold font-display text-[#c6ff00] tracking-tight order-1">
             {figmaSystems}+
           </dd>
         </div>

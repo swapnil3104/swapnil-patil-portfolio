@@ -245,7 +245,7 @@ export const WorkSection: React.FC = () => {
         </div>
 
         {/* Search Input Filter */}
-        <div className="relative min-w-[240px] sm:w-64">
+        <div className="relative w-full md:w-64 min-w-0">
           <SearchIcon
             size={14}
             className="absolute left-3 top-1/2 -translate-y-1/2 text-typography-dim pointer-events-none"
@@ -340,7 +340,7 @@ export const WorkSection: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setShowAllSecondary(true)}
-                  className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#111413] hover:bg-[#181d1a] border border-white/10 hover:border-accent-emerald/40 text-typography-headline text-xs font-mono transition-all duration-200 hover:shadow-lg hover:shadow-accent-emerald/10"
+                  className="group inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 min-h-[44px] max-w-full rounded-2xl sm:rounded-full bg-[#111413] hover:bg-[#181d1a] border border-white/10 hover:border-accent-emerald/40 text-typography-headline text-xs font-mono text-center leading-snug transition-all duration-200 hover:shadow-lg hover:shadow-accent-emerald/10"
                 >
                   <span className="w-2 h-2 rounded-full bg-accent-emerald group-hover:animate-ping" />
                   <span>Explore {secondaryProjects.length} Additional Production Repositories (YOLO, OpenCV, MCP &amp; Tools)</span>

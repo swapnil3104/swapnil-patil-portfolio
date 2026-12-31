@@ -133,28 +133,28 @@ export const AboutPage: React.FC = () => {
           </div>
 
           {/* Stats Bar */}
-          <div className="grid grid-cols-3 border-y border-white/[0.12] py-6 sm:py-8 mb-20 sm:mb-24">
-            <div className="pr-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+          <div className="grid grid-cols-3 border-y border-white/[0.12] py-5 sm:py-8 mb-20 sm:mb-24">
+            <div className="pr-2 sm:pr-4 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Years of Code
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-white tracking-tight">
                 {yearsCount}+
               </div>
             </div>
-            <div className="px-4 sm:px-8 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="px-2 sm:px-8 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Systems Shipped
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-white tracking-tight">
                 {productsCount}
               </div>
             </div>
-            <div className="pl-4 sm:pl-8">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pl-2 sm:pl-8 min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Clients & Teams
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
                 {clientsCount}
               </div>
             </div>
@@ -266,17 +266,17 @@ export const AboutPage: React.FC = () => {
 
                   {/* Telemetry metadata footer */}
                   <div className="p-3 bg-white/[0.02] border border-white/[0.06] rounded-xl font-mono text-xs space-y-1.5">
-                    <div className="flex justify-between text-[#8a928f]">
+                    <div className="flex flex-wrap justify-between gap-x-3 gap-y-0.5 text-[#8a928f]">
                       <span>Role</span>
-                      <span className="text-white">AI/ML Engineer & Product Designer</span>
+                      <span className="text-white text-right">AI/ML Engineer & Product Designer</span>
                     </div>
-                    <div className="flex justify-between text-[#8a928f]">
+                    <div className="flex flex-wrap justify-between gap-x-3 gap-y-0.5 text-[#8a928f]">
                       <span>Education</span>
-                      <span className="text-white">B.Tech CSE (8.80 SGPA)</span>
+                      <span className="text-white text-right">B.Tech CSE (8.80 SGPA)</span>
                     </div>
-                    <div className="flex justify-between text-[#8a928f]">
+                    <div className="flex flex-wrap justify-between gap-x-3 gap-y-0.5 text-[#8a928f]">
                       <span>Availability</span>
-                      <span className="text-[#c6ff00]">Immediate Deployment</span>
+                      <span className="text-[#c6ff00] text-right">Immediate Deployment</span>
                     </div>
                   </div>
                 </div>
@@ -390,7 +390,7 @@ export const AboutPage: React.FC = () => {
               {/* Code Review Entries */}
               <div className="divide-y divide-white/[0.06]">
                 {CODE_REVIEWS.map((rev, idx) => (
-                  <div key={rev.author} className="p-6 sm:p-8 flex items-start gap-4 sm:gap-6 hover:bg-white/[0.01] transition-colors">
+                  <div key={rev.author} className="p-4 sm:p-8 flex items-start gap-3 sm:gap-6 hover:bg-white/[0.01] transition-colors">
                     {/* Line number gutter */}
                     <div className="font-mono text-xs text-[#8a928f]/40 pt-1 select-none">
                       {(idx + 1).toString().padStart(2, '0')}

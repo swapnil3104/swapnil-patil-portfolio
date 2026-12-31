@@ -74,36 +74,36 @@ export const ServicesPage: React.FC = () => {
           </div>
 
           {/* Stats Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 border-y border-white/[0.12] py-6 sm:py-8 mb-10 sm:mb-12 gap-6">
-            <div className="pr-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+          <div className="grid grid-cols-2 md:grid-cols-4 border-y border-white/[0.12] py-6 sm:py-8 mb-10 sm:mb-12 gap-y-6 gap-x-4">
+            <div className="pr-3 sm:pr-4 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Model Latency
               </div>
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-[#c6ff00] tracking-tight">
+              <div className="font-mono text-2xl sm:text-4xl font-bold text-[#c6ff00] tracking-tight">
                 {latencyScore} ms
               </div>
             </div>
-            <div className="px-2 sm:px-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pl-1 sm:px-4 md:border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Production SLA
               </div>
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-4xl font-bold text-white tracking-tight">
                 {uptimeScore}.9%
               </div>
             </div>
-            <div className="px-2 sm:px-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pr-3 sm:px-4 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Layout Shift
               </div>
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-4xl font-bold text-white tracking-tight">
                 0.00 CLS
               </div>
             </div>
-            <div className="pl-4">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pl-1 sm:pl-4 min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Response Window
               </div>
-              <div className="font-mono text-3xl sm:text-4xl font-bold text-[#c6ff00] tracking-tight">
+              <div className="font-mono text-2xl sm:text-4xl font-bold text-[#c6ff00] tracking-tight">
                 &lt;24 hrs
               </div>
             </div>
@@ -177,7 +177,7 @@ export const ServicesPage: React.FC = () => {
             <button
               type="button"
               onClick={() => navigate('/lab')}
-              className="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-[#c6ff00] hover:bg-[#d4ff00] text-black font-mono font-semibold text-sm tracking-tight transition-all duration-300 shadow-[0_0_20px_rgba(198,255,0,0.25)] hover:shadow-[0_0_30px_rgba(198,255,0,0.45)] hover:-translate-y-0.5 whitespace-nowrap flex-shrink-0"
+              className="inline-flex items-center justify-center gap-3 px-6 py-3.5 min-h-[44px] max-w-full rounded-full bg-[#c6ff00] hover:bg-[#d4ff00] text-black font-mono font-semibold text-sm tracking-tight transition-all duration-300 shadow-[0_0_20px_rgba(198,255,0,0.25)] hover:shadow-[0_0_30px_rgba(198,255,0,0.45)] hover:-translate-y-0.5 whitespace-normal sm:whitespace-nowrap text-center flex-shrink-0"
             >
               <span>Explore /lab Page</span>
               <ArrowRightIcon className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

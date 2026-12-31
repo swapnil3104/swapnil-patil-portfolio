@@ -141,11 +141,11 @@ export const Navbar: React.FC = () => {
               <span>Resume</span>
             </a>
 
-            {/* Primary Get In Touch Action Link — Navigates to /contact */}
+            {/* Primary Get In Touch Action Link — Navigates to /contact (hidden on <sm since it's in MobileDrawer) */}
             <a
               href="/contact"
               onClick={(e) => handleNavClick(e, '/contact')}
-              className="relative group overflow-hidden whitespace-nowrap flex-shrink-0 px-3.5 sm:px-4 py-1.5 rounded-full border border-white/[0.18] bg-white/[0.05] hover:bg-[#c6ff00] hover:text-black hover:border-[#c6ff00] text-[#f2f4f3] font-medium text-xs font-mono tracking-tight transition-all duration-300 hover:shadow-[0_0_20px_rgba(198,255,0,0.35)] hover:-translate-y-0.5 active:translate-y-0 inline-flex items-center justify-center"
+              className="hidden sm:inline-flex relative group overflow-hidden whitespace-nowrap flex-shrink-0 px-3.5 sm:px-4 py-1.5 min-h-[38px] rounded-full border border-white/[0.18] bg-white/[0.05] hover:bg-[#c6ff00] hover:text-black hover:border-[#c6ff00] text-[#f2f4f3] font-medium text-xs font-mono tracking-tight transition-all duration-300 hover:shadow-[0_0_20px_rgba(198,255,0,0.35)] hover:-translate-y-0.5 active:translate-y-0 items-center justify-center"
             >
               <span className="relative z-10">Get in touch</span>
               <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 ease-out pointer-events-none" />
@@ -186,6 +186,7 @@ export const Navbar: React.FC = () => {
         onClose={handleCloseMenu}
         navItems={NAV_ITEMS}
         activeSection={currentRoute !== 'home' ? currentRoute : activeSection}
+        isScrolled={isScrolled}
       />
     </>
   );

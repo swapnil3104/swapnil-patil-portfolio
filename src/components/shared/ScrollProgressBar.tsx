@@ -83,7 +83,7 @@ export const ScrollProgressBar: React.FC = () => {
 
       {/* Floating Bottom Telemetry & Quick Navigation HUD */}
       <div
-        className={`fixed bottom-6 right-6 z-40 flex items-center gap-2 transition-all duration-300 ${
+        className={`fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex items-center gap-2 transition-all duration-300 ${
           showBackToTop ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0 pointer-events-none'
         }`}
       >
@@ -100,7 +100,7 @@ export const ScrollProgressBar: React.FC = () => {
           type="button"
           onClick={scrollToTop}
           aria-label="Scroll back to top"
-          className="group flex items-center justify-center w-10 h-10 rounded-full bg-[#121614]/90 backdrop-blur-md border border-white/[0.15] hover:border-[#c6ff00] text-[#f2f4f3] hover:text-[#c6ff00] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(198,255,0,0.3)] focus-visible:outline-none"
+          className="group flex items-center justify-center w-11 h-11 rounded-full bg-[#121614]/90 backdrop-blur-md border border-white/[0.15] hover:border-[#c6ff00] text-[#f2f4f3] hover:text-[#c6ff00] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(198,255,0,0.3)] focus-visible:outline-none"
         >
           <ArrowUpIcon size={15} className="group-hover:-translate-y-0.5 transition-transform" />
         </button>

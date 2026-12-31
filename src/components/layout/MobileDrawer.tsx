@@ -16,6 +16,7 @@ interface MobileDrawerProps {
   onClose: () => void;
   navItems: NavItem[];
   activeSection: string;
+  isScrolled?: boolean;
 }
 
 export const MobileDrawer: React.FC<MobileDrawerProps> = ({
@@ -23,6 +24,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({
   onClose,
   navItems,
   activeSection,
+  isScrolled = false,
 }) => {
   const drawerRef = useRef<HTMLDivElement>(null);
   const firstFocusableRef = useRef<HTMLAnchorElement>(null);
@@ -94,10 +96,12 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({
       role="dialog"
       aria-modal="true"
       aria-label="Mobile Navigation Menu"
-      className="fixed inset-x-0 top-16 bottom-0 z-40 bg-[#0c0e0d]/95 backdrop-blur-2xl border-t border-white/[0.08] flex flex-col justify-between p-6 overflow-y-auto animate-fadeIn lg:hidden"
+      className={`fixed inset-x-0 ${
+        isScrolled ? 'top-[65px]' : 'top-[77px]'
+      } bottom-0 z-40 bg-[#0c0e0d]/98 backdrop-blur-2xl border-t border-white/[0.08] flex flex-col justify-between p-5 sm:p-6 overflow-y-auto overflow-x-hidden animate-fadeIn lg:hidden`}
     >
       {/* Navigation Links */}
-      <nav aria-label="Mobile Navigation" className="space-y-2 mt-4">
+      <nav aria-label="Mobile Navigation" className="space-y-2 mt-2">
         {navItems.map((item, index) => {
           const isActive = activeSection === item.id;
           return (
@@ -106,7 +110,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({
               ref={index === 0 ? firstFocusableRef : undefined}
               href={item.href}
               onClick={(e) => handleLinkClick(e, item.href)}
-              className={`flex items-center justify-between p-3.5 rounded-lg border transition-all ${
+              className={`min-h-[48px] flex items-center justify-between px-3.5 py-3 rounded-lg border transition-all ${
                 isActive
                   ? 'bg-white/[0.06] border-[#c6ff00]/40 text-[#c6ff00]'
                   : 'bg-white/[0.02] border-white/[0.04] text-typography-headline hover:bg-white/[0.05] hover:border-white/[0.1]'

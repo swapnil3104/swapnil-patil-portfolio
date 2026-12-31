@@ -151,7 +151,7 @@ export const ConsultantSection: React.FC = () => {
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           {/* Category Tabs */}
           <div
-            className="flex flex-wrap items-center gap-1.5 p-1 rounded-full bg-white/[0.03] border border-white/[0.08]"
+            className="flex flex-wrap items-center gap-1.5 p-1.5 sm:p-1 rounded-2xl sm:rounded-full bg-white/[0.03] border border-white/[0.08]"
             role="tablist"
             aria-label="Client Categories"
           >

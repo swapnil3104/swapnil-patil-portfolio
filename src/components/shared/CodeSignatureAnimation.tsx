@@ -236,7 +236,7 @@ export const CodeSignatureAnimation: React.FC = () => {
         ) : (
           /* Interactive Hover / Click Matrix Scramble */
           <h2
-            className="font-display font-black text-[11.5vw] leading-none tracking-tighter text-white/[0.08] group-hover:text-white/[0.18] transition-all duration-300 whitespace-nowrap drop-shadow-sm flex items-center justify-center gap-[0.05em]"
+            className="font-display font-black text-[clamp(1.25rem,8.8vw,6.75rem)] leading-none tracking-tighter text-white/[0.08] group-hover:text-white/[0.18] transition-all duration-300 whitespace-nowrap drop-shadow-sm flex items-center justify-center gap-[0.04em] max-w-full"
             aria-label="Swapnil Patil"
             onClick={runCodeAnimation}
           >

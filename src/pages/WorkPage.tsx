@@ -180,9 +180,9 @@ export const WorkPage: React.FC = () => {
 
           {/* Editorial Display Heading */}
           <div className="max-w-4xl mb-6">
-            <h1 className="font-display font-extrabold text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight leading-[0.98] text-[#f2f4f3]">
+            <h1 className="font-display font-extrabold text-[2rem] sm:text-6xl md:text-7xl lg:text-8xl tracking-tight leading-[1.02] sm:leading-[0.98] text-[#f2f4f3] break-words">
               Engineering intelligent systems, each one{' '}
-              <span className="text-[#c6ff00] underline decoration-[#c6ff00]/40 decoration-wavy decoration-2 underline-offset-8">
+              <span className="text-[#c6ff00] underline decoration-[#c6ff00]/40 decoration-wavy decoration-2 underline-offset-4 sm:underline-offset-8">
                 measured.
               </span>
             </h1>
@@ -196,28 +196,28 @@ export const WorkPage: React.FC = () => {
           </div>
 
           {/* Stats Bar */}
-          <div className="grid grid-cols-3 border-y border-white/[0.12] py-6 sm:py-8 mb-10 sm:mb-12">
-            <div className="pr-4 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+          <div className="grid grid-cols-3 border-y border-white/[0.12] py-5 sm:py-8 mb-10 sm:mb-12">
+            <div className="pr-2 sm:pr-4 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Core Repos
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-white tracking-tight">
                 {repoCount}
               </div>
             </div>
-            <div className="px-4 sm:px-8 border-r border-white/[0.08]">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="px-2 sm:px-8 border-r border-white/[0.08] min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Client Shipments
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-white tracking-tight">
                 {shipmentCount}
               </div>
             </div>
-            <div className="pl-4 sm:pl-8">
-              <div className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5">
+            <div className="pl-2 sm:pl-8 min-w-0">
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#8a928f] mb-1.5 leading-tight">
                 Target Score / FPS
               </div>
-              <div className="font-mono text-3xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
+              <div className="font-mono text-2xl sm:text-5xl font-bold text-[#c6ff00] tracking-tight">
                 {fpsScore}
               </div>
             </div>
@@ -287,7 +287,7 @@ export const WorkPage: React.FC = () => {
                   onMouseEnter={() => setHoveredCardId(project.id)}
                   onMouseLeave={() => setHoveredCardId(null)}
                   onClick={() => handleCardClick(project)}
-                  className={`group relative bg-[#111413] border rounded-[22px] overflow-hidden p-6 sm:p-7 flex flex-col justify-between cursor-pointer transition-all duration-300 ${
+                  className={`group relative min-w-0 bg-[#111413] border rounded-[22px] overflow-hidden p-4 sm:p-7 flex flex-col justify-between cursor-pointer transition-all duration-300 ${
                     isHovered
                       ? 'border-[#c6ff00] shadow-[0_0_35px_rgba(198,255,0,0.16)] -translate-y-1.5'
                       : 'border-white/[0.09] hover:border-white/[0.2]'

@@ -26,11 +26,11 @@ export const AboutEditorial: React.FC = () => {
       </div>
 
       {/* Key Telemetry KPI Badges */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
-        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors">
-          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00]">
-            <GraduationCapIcon size={16} />
-            <span className="font-mono text-xs text-[#8a928f]">ADCET B.Tech</span>
+      <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 pt-2">
+        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors min-w-0">
+          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00] min-w-0">
+            <GraduationCapIcon size={16} className="flex-shrink-0" />
+            <span className="font-mono text-xs text-[#8a928f] truncate">ADCET B.Tech</span>
           </div>
           <div className="text-lg sm:text-xl font-bold font-mono text-[#f2f4f3]">
             8.80 <span className="text-xs font-normal text-[#8a928f]">SGPA</span>
@@ -40,10 +40,10 @@ export const AboutEditorial: React.FC = () => {
           </div>
         </div>
 
-        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors">
-          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00]">
-            <BriefcaseIcon size={16} />
-            <span className="font-mono text-xs text-[#8a928f]">Consulting</span>
+        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors min-w-0">
+          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00] min-w-0">
+            <BriefcaseIcon size={16} className="flex-shrink-0" />
+            <span className="font-mono text-xs text-[#8a928f] truncate">Consulting</span>
           </div>
           <div className="text-lg sm:text-xl font-bold font-mono text-[#f2f4f3]">
             11+ <span className="text-xs font-normal text-[#8a928f]">Live</span>
@@ -53,10 +53,10 @@ export const AboutEditorial: React.FC = () => {
           </div>
         </div>
 
-        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors">
-          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00]">
-            <AwardIcon size={16} />
-            <span className="font-mono text-xs text-[#8a928f]">Research</span>
+        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors min-w-0">
+          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00] min-w-0">
+            <AwardIcon size={16} className="flex-shrink-0" />
+            <span className="font-mono text-xs text-[#8a928f] truncate">Research</span>
           </div>
           <div className="text-lg sm:text-xl font-bold font-mono text-[#f2f4f3]">
             ₹1.5L+
@@ -66,10 +66,10 @@ export const AboutEditorial: React.FC = () => {
           </div>
         </div>
 
-        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors">
-          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00]">
-            <SparklesIcon size={16} />
-            <span className="font-mono text-xs text-[#8a928f]">B-Plan</span>
+        <div className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.08] hover:border-[#c6ff00]/40 transition-colors min-w-0">
+          <div className="flex items-center gap-2 mb-1.5 text-[#c6ff00] min-w-0">
+            <SparklesIcon size={16} className="flex-shrink-0" />
+            <span className="font-mono text-xs text-[#8a928f] truncate">B-Plan</span>
           </div>
           <div className="text-lg sm:text-xl font-bold font-mono text-[#f2f4f3]">
             1st <span className="text-xs font-normal text-[#8a928f]">Place</span>

@@ -273,7 +273,7 @@ export const LabSection: React.FC = () => {
         </div>
 
         {/* Real-time Search Input */}
-        <div className="relative min-w-[240px] max-w-sm">
+        <div className="relative w-full md:w-64 min-w-0 max-w-sm">
           <SearchIcon
             size={14}
             className="absolute left-3.5 top-1/2 -translate-y-1/2 text-typography-dim pointer-events-none"
