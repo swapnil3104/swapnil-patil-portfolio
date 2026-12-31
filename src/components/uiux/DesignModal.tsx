@@ -73,13 +73,16 @@ export const DesignModal: React.FC<DesignModalProps> = ({ design, isOpen, onClos
         {/* Header Preview Graphic */}
         <div className="relative">
           {design.image ? (
-            <div className="relative w-full h-48 sm:h-64 overflow-hidden bg-[#080b09]">
+            <div className="relative w-full aspect-video max-h-[380px] overflow-hidden bg-[#080b09]">
               <img
                 src={design.image}
-                alt={`${design.title} design system preview`}
+                alt={`${design.title} — ${design.domain} preview`}
+                width={1600}
+                height={900}
+                decoding="async"
                 className="w-full h-full object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0c0f0d] via-black/30 to-black/20 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0c0f0d]/85 via-transparent to-black/15 pointer-events-none" />
             </div>
           ) : (
             <DesignVisual id={design.id} className="h-48 sm:h-60" />

@@ -17,7 +17,6 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
   const [activeTab, setActiveTab] = useState<TabType>('overview');
   const [copiedClone, setCopiedClone] = useState(false);
   const [modalImageError, setModalImageError] = useState(false);
-  const [triedModalOnlineFallback, setTriedModalOnlineFallback] = useState(false);
 
   const { dialogRef } = useModalDialog<HTMLDivElement>({
     isOpen: isOpen && !!project,
@@ -26,7 +25,6 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
 
   useEffect(() => {
     setModalImageError(false);
-    setTriedModalOnlineFallback(false);
     if (isOpen) {
       setActiveTab('overview');
     }
@@ -198,14 +196,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
 
               <div>
                 {(() => {
-                  const onlineModalImageUrl = project
-                    ? `https://image.pollinations.ai/prompt/${encodeURIComponent(
-                      `${project.title} ${project.category} futuristic artificial intelligence engineering dark interface high tech`
-                    )}?width=1200&height=675&nologo=true`
-                    : '';
-                  const modalImageSrc = project.image
-                    ? (triedModalOnlineFallback ? onlineModalImageUrl : project.image)
-                    : onlineModalImageUrl;
+                  const modalImageSrc = project.image;
                   const hasModalImage = !modalImageError && Boolean(modalImageSrc);
 
                   return (
@@ -219,20 +210,17 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
                         )}
                       </h4>
                       {hasModalImage ? (
-                        <div className="relative w-full h-56 sm:h-80 rounded-xl overflow-hidden border border-white/10 bg-[#070908] group">
+                        <div className="relative w-full aspect-video max-h-[420px] rounded-xl overflow-hidden border border-white/10 bg-[#070908] group">
                           <img
                             src={modalImageSrc}
-                            alt={`${project.title} preview`}
-                            onError={() => {
-                              if (!triedModalOnlineFallback && project.image) {
-                                setTriedModalOnlineFallback(true);
-                              } else {
-                                setModalImageError(true);
-                              }
-                            }}
+                            alt={`${project.title} — ${project.category} preview`}
+                            width={1600}
+                            height={900}
+                            decoding="async"
+                            onError={() => setModalImageError(true)}
                             className="w-full h-full object-cover object-center"
                           />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent pointer-events-none" />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none" />
                           <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2 text-xs font-mono min-w-0">
                             <span className="text-[#f2f4f3] font-semibold truncate min-w-0">{project.title}</span>
                             <button

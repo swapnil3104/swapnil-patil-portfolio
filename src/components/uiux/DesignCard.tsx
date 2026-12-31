@@ -38,16 +38,18 @@ export const DesignCard: React.FC<DesignCardProps> = ({ design, onOpenDetails })
         }}
       >
         {hasImage ? (
-          <div className="relative w-full h-48 sm:h-52 overflow-hidden bg-[#080b09] flex items-center justify-center">
+          <div className="relative w-full aspect-video overflow-hidden bg-[#080b09]">
             <img
               src={design.image}
-              alt={`${design.title} design system preview`}
+              alt={`${design.title} — ${design.domain} design system preview`}
+              width={1600}
+              height={900}
               loading="lazy"
+              decoding="async"
               onError={() => setImageError(true)}
               className="w-full h-full object-cover object-center group-hover/visual:scale-105 transition-transform duration-500 ease-out"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e0d] via-black/25 to-black/10 pointer-events-none" />
-            <div className="absolute inset-0 bg-grid-pattern opacity-15 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e0d]/60 via-transparent to-black/15 pointer-events-none" />
           </div>
         ) : (
           <DesignVisual id={design.id} />

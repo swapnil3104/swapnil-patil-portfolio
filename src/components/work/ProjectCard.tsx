@@ -15,26 +15,13 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
   isFeatured = false,
 }) => {
   const [imageError, setImageError] = useState(false);
-  const [triedOnlineFallback, setTriedOnlineFallback] = useState(false);
   const topMetric = project.caseStudy?.metrics?.[0];
 
-  // Dynamic online generative AI image based on project name & domain
-  const onlineGeneratedUrl = `https://image.pollinations.ai/prompt/${encodeURIComponent(
-    `${project.title} ${project.category} futuristic artificial intelligence engineering dark interface high tech`
-  )}?width=1200&height=675&nologo=true`;
-
-  const imageSrc = project.image
-    ? (triedOnlineFallback ? onlineGeneratedUrl : project.image)
-    : onlineGeneratedUrl;
-
-  const hasImage = !imageError;
+  const imageSrc = project.image;
+  const hasImage = Boolean(imageSrc) && !imageError;
 
   const handleImageError = () => {
-    if (!triedOnlineFallback && project.image) {
-      setTriedOnlineFallback(true);
-    } else {
-      setImageError(true);
-    }
+    setImageError(true);
   };
 
   return (
@@ -77,20 +64,21 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           title="Click to view full architecture & case study"
         >
           {hasImage ? (
-            <div className="relative w-full h-48 sm:h-52 overflow-hidden bg-[#080b09] flex items-center justify-center">
+            <div className="relative w-full aspect-video overflow-hidden bg-[#080b09]">
               <img
                 src={imageSrc}
-                alt={`${project.title} project preview`}
+                alt={`${project.title} — ${project.category} interface preview`}
+                width={1600}
+                height={900}
                 loading="lazy"
+                decoding="async"
                 onError={handleImageError}
                 className="w-full h-full object-cover object-center group-hover/visual:scale-105 transition-transform duration-500 ease-out"
               />
-              {/* Subtle dark gradient overlay for technical contrast */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e0d] via-black/25 to-black/20 pointer-events-none" />
-              {/* Background architectural grid pattern */}
-              <div className="absolute inset-0 bg-grid-pattern opacity-15 pointer-events-none" />
+              {/* Subtle bottom vignette for crisp framing */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e0d]/70 via-transparent to-transparent pointer-events-none" />
               {/* Corner Category Tag Badge */}
-              <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded text-[10px] font-mono bg-black/80 border border-white/10 text-[#8a928f] backdrop-blur-sm pointer-events-none">
+              <div className="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-black/75 border border-white/15 text-[#d4d8d6] backdrop-blur-md pointer-events-none">
                 {project.category}
               </div>
             </div>

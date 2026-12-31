@@ -42,13 +42,16 @@ export const ClientModal: React.FC<ClientModalProps> = ({ client, isOpen, onClos
         {/* Header Preview Graphic */}
         <div className="relative">
           {client.image ? (
-            <div className="relative w-full h-48 sm:h-64 overflow-hidden bg-[#080b09]">
+            <div className="relative w-full aspect-video max-h-[380px] overflow-hidden bg-[#080b09]">
               <img
                 src={client.image}
-                alt={`${client.name} commercial preview`}
-                className="w-full h-full object-cover object-top"
+                alt={`${client.name} — ${client.industry} preview`}
+                width={1600}
+                height={900}
+                decoding="async"
+                className="w-full h-full object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0e1210] via-black/30 to-black/20 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0e1210]/85 via-transparent to-black/15 pointer-events-none" />
             </div>
           ) : (
             <ClientVisual id={client.id} className="h-48 sm:h-56" />

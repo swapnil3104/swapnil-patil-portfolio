@@ -33,16 +33,18 @@ export const ClientCard: React.FC<ClientCardProps> = ({ client, index, onOpenDet
         }}
       >
         {hasImage ? (
-          <div className="relative w-full h-48 sm:h-52 overflow-hidden bg-[#080b09] flex items-center justify-center">
+          <div className="relative w-full aspect-video overflow-hidden bg-[#080b09]">
             <img
               src={client.image}
-              alt={`${client.name} commercial deployment`}
+              alt={`${client.name} — ${client.industry} live deployment preview`}
+              width={1600}
+              height={900}
               loading="lazy"
+              decoding="async"
               onError={() => setImageError(true)}
-              className="w-full h-full object-cover object-top group-hover/visual:scale-105 transition-transform duration-500 ease-out"
+              className="w-full h-full object-cover object-center group-hover/visual:scale-105 transition-transform duration-500 ease-out"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e0d] via-black/25 to-black/10 pointer-events-none" />
-            <div className="absolute inset-0 bg-grid-pattern opacity-15 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0c0e0d]/65 via-transparent to-black/15 pointer-events-none" />
           </div>
         ) : (
           <ClientVisual id={client.id} />

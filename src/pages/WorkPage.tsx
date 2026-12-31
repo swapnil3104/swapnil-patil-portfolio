@@ -294,12 +294,15 @@ export const WorkPage: React.FC = () => {
                   }`}
                 >
                   {/* Top Thumbnail Image */}
-                  <div className="relative w-full aspect-[16/10] rounded-[14px] overflow-hidden bg-[#0d100f] border border-white/[0.06] mb-6">
+                  <div className="relative w-full aspect-video rounded-[14px] overflow-hidden bg-[#0d100f] border border-white/[0.06] mb-6">
                     <img
                       src={project.image}
-                      alt={project.title}
+                      alt={`${project.title} — ${project.categoryBadge} preview`}
+                      width={1600}
+                      height={900}
                       loading="lazy"
-                      className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                      decoding="async"
+                      className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                       onError={(e) => {
                         // Fallback image if local webp fails
                         (e.target as HTMLImageElement).src = '/assets/projects/quantum-deepfake-detection.webp';
